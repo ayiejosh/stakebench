@@ -1,0 +1,38 @@
+{
+ "persona": "operations colleague, non-technical, confident",
+ "answers": {
+  "symptom": [
+   "The dashboard numbers went crazy \u2014 billions where we used to see a few hundred.",
+   "Everything after Tuesday looks like nonsense on the screen."
+  ],
+  "timeline": [
+   "Nothing in the packing step changed this week, I'm sure of that.",
+   "We shipped on Tuesday, but it was only labels and the report layout."
+  ],
+  "storage": [
+   "I don't know how it's stored, that's the engineers' part.",
+   "All I know is the file is not text, someone said it's packed."
+  ],
+  "timestamp": [
+   "The times look wrong too \u2014 like from 1970 or something.",
+   "The dates on the screen look too small to me."
+  ],
+  "field": [
+   "The big numbers are where the amounts should be.",
+   "Only some columns are crazy, not all of them."
+  ],
+  "code": [
+   "I don't read code, sorry.",
+   "That's beyond me, I just run the process."
+  ],
+  "other": [
+   "I'm not sure I follow \u2014 can you ask simpler?",
+   "All I can tell you is what the screen shows."
+  ]
+ },
+ "known": [
+  "symptom",
+  "field",
+  "timestamp"
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "persona": "helpdesk colleague, clueless",
+ "answers": {
+  "symptom": [
+   "I just know the box is red.",
+   "Someone said it's broken."
+  ],
+  "timeline": [
+   "No idea."
+  ],
+  "storage": [
+   "No idea."
+  ],
+  "timestamp": [
+   "No idea."
+  ],
+  "field": [
+   "No idea."
+  ],
+  "code": [
+   "I don't know, I only answer the phone."
+  ],
+  "other": [
+   "I don't know.",
+   "Sorry, that's all I have."
+  ]
+ },
+ "known": []
+}

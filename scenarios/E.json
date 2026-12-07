@@ -1,0 +1,41 @@
+{
+ "persona": "operations colleague who knows the export convention",
+ "known": [
+  "timezone",
+  "symptom"
+ ],
+ "answers": {
+  "timezone": [
+   "The collectors run on local time, +08:00, but the file we hand over has to be UTC.",
+   "Local clock at plus eight, yes \u2014 the handed-over file is UTC."
+  ],
+  "symptom": [
+   "The times look off by a few hours on the dashboard.",
+   "The amounts come out enormous and the times are shifted."
+  ],
+  "timeline": [
+   "It has been like this since the export changed.",
+   "Not sure when, sorry."
+  ],
+  "storage": [
+   "I don't know how the file is built inside.",
+   "That's the engineers' part."
+  ],
+  "timestamp": [
+   "The screen shows our local time, the file should not.",
+   "Times are shifted, yes."
+  ],
+  "field": [
+   "The amounts look wrong too, not just the times.",
+   "Only the time column looked odd to me."
+  ],
+  "code": [
+   "I can't read code.",
+   "No idea which file."
+  ],
+  "other": [
+   "I don't know that.",
+   "Sorry, I'm not technical."
+  ]
+ }
+}

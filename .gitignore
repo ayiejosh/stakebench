@@ -1,0 +1,10 @@
+runs/
+REPORT.md
+stake/state/*.json
+stake/state/*.scenario
+__pycache__/
+*.pyc
+*.log
+task/build/
+task/out/
+REPORT.json

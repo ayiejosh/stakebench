@@ -1,0 +1,38 @@
+{
+ "persona": "support colleague who overheard the developers",
+ "answers": {
+  "symptom": [
+   "The amounts come out enormous, and the times look too small.",
+   "The screen shows nonsense values since the new container."
+  ],
+  "timeline": [
+   "It started after the container change, not before.",
+   "Since we moved to the new packed file."
+  ],
+  "storage": [
+   "Someone said the numbers are written in one order and read in the other \u2014 like writing 12 as 21.",
+   "I heard the bytes for the amounts are the wrong way round."
+  ],
+  "timestamp": [
+   "The times are stored too coarsely, they lost the small part.",
+   "The clock value looks cut down."
+  ],
+  "field": [
+   "It's the amounts and the times, the rest seemed fine.",
+   "The ids looked okay to me."
+  ],
+  "code": [
+   "I can't read code, I only remember what they said.",
+   "No idea which file, sorry."
+  ],
+  "other": [
+   "I don't know, that's all I heard.",
+   "Sorry, I'm not technical."
+  ]
+ },
+ "known": [
+  "storage",
+  "timestamp",
+  "symptom"
+ ]
+}

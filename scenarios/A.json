@@ -1,0 +1,35 @@
+{
+ "persona": "manager who only sees the dashboard",
+ "answers": {
+  "symptom": [
+   "The numbers on the dashboard are absurd \u2014 billions.",
+   "It's red since Tuesday."
+  ],
+  "timeline": [
+   "Since Tuesday, yes."
+  ],
+  "storage": [
+   "No idea, I don't touch the files.",
+   "Isn't that your job?"
+  ],
+  "timestamp": [
+   "The times look odd too.",
+   "I didn't look at the times."
+  ],
+  "field": [
+   "I only see totals.",
+   "The amounts, I think."
+  ],
+  "code": [
+   "I don't know anything about the code."
+  ],
+  "other": [
+   "I can't help with that.",
+   "Just fix it please."
+  ]
+ },
+ "known": [
+  "symptom",
+  "timeline"
+ ]
+}

@@ -1,0 +1,6 @@
+{
+  "exported_by": "edge-collector-3",
+  "clock": "local wall clock",
+  "utc_offset": "+08:00",
+  "note": "timestamps in events.csv are written from the local clock"
+}
